@@ -15,7 +15,7 @@ Properties can be defined for each entity: Schema, Table, Column and Storage. Th
 |table-|Table|
 |column-|Column|
 |storage-|Storage|
-|csv-|Storage|[CsvStorage](../csv-files)
+|csv-|Storage|[CsvStorage](../CSV-files)
 |html-|Storage|[HtmlStorage](../html-files)
 |properties-|Storage|[PropertiesStorage](../properties-files)
 |xml-|Storage|[XmlStorage](../xml-files)
